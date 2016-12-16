@@ -21,5 +21,5 @@ The gff3-sort.py would automatically ignore the hash tag lines other than ##gff-
 In addition, if your input gff file contains a feature has two or more parent IDs, the program would replicate the feature and list it under each parent. Thus, the lines of output would be more than the input. 
 
 # Genernate biological sequences from a GFF3 file
-### Q:Which codons are considered for translation?
+### Q: Which codons are considered for translation?
 Translation from 64 combitions of [standard codons](https://www-bimas.cit.nih.gov/molbio/translate/codes.html) (Only standard codons and universal stop condons are considered.)
