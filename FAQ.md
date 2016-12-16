@@ -14,9 +14,9 @@ Please view the wike page of [QC phase](https://github.com/NAL-i5K/I5KNAL_OGS/wi
 ### Q: Why are the lines of the sorted gff different from the input?
 The gff3-sort.py would automatically ignore the hash tag lines other than ##gff-version 3 and ###. Therefore, the total lines of the output file might be different from the input. To check the consistency of the lines, please use the following command,
 
->  grep -v "#" annotations1.gff |wc -l
+>  grep -v "#" input.gff |wc -l
 
->  grep -v "#" annotations1_sorted.gff |wc -l
+>  grep -v "#" sorted.gff |wc -l
 
 In addition, if your input gff file contains a feature has two or more parent IDs, the program would replicate the feature and list it under each parent. Thus, the lines of output would be more than the input. 
 
