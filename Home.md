@@ -7,4 +7,4 @@ Welcome to the GFF3toolkit wiki!
     - Sort a GFF3 file
     - Genernate biological sequences from a GFF3 file
 
-+ [Q & A]()
++ [FAQ]()
