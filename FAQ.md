@@ -20,3 +20,7 @@ In addition, if your input gff file contains a feature that has two or more pare
 
 ## Q: Which codons are considered for translation? (Generate biological sequences from a GFF3 file: gff3_to_fasta.py)
 Translation from 64 combinations of [standard codons](https://www-bimas.cit.nih.gov/molbio/translate/codes.html) (Only standard codons and universal stop codons are considered.)
+
+## Q: Why is gff-QC.py taking so long to run? (Detection of GFF3 format errors: gff-QC.py)
+gff-QC.py can take a while if your gff3 file is large - please be patient!
+
