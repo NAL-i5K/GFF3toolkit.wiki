@@ -5,6 +5,6 @@ Welcome to the GFF3toolkit wiki!
 + Current functions
     - Detection of GFF3 format errors
     - Sort a GFF3 file
-    - Genernate biological sequences from a GFF3 file
+    - Generate biological sequences from a GFF3 file
 
-+ [FAQ](https://github.com/NAL-i5K/GFF3toolkit/wiki/FAQ)
++ [FAQ - Frequently asked questions](wiki/FAQ)
