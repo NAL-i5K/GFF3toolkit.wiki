@@ -12,13 +12,15 @@ The error category of 'Intra-model' collects all kinds of formatting errors that
 
 |Error_Code|Error_Tag|Note|
 |:------|:------|:-----|
-|Ema0001|redundant length of the gene|Done|
-|Ema0002|internal stops|Done|
-|Ema0003|This feature is not contained within the feature boundaries of parent|Done|
-|Ema0004|Incomplete gene feature that should be contain at least one mRNA, exon, and CDS|Done|
-|Ema0005|unusual child features in the type of pseudogene found|Done|
+|Ema0001|Parent feature start and end coordinates exceed those of child features|Done|
+|Ema0002|Protein sequence contains internal stop codons|Done|
+|Ema0003|This feature is not contained within the parent feature coordinates|Done|
+|Ema0004|Incomplete gene feature that should contain at least one mRNA, exon, and CDS|Done|
+|Ema0005|Pseudogene has invalid child feature type|Done|
 |Ema0006|Wrong phase|Done|
-|Ema0007|Inconsistent CDS strand with parent|Done|
+|Ema0007|CDS and parent feature on different strands|Done|
+|Ema0008|Warning for distinct isoforms that do not share any regions|Done|
+|Ema0009|Incorrectly merged gene parent? Isoforms that do not share coding sequences are found|Done|
 
 ### Inter-model: Multiple features across models (Emr)
 The error category of 'Inter-model' collects all kinds of formatting errors that could be found by the comparison between multiple gene models. An error belongs to this category would be bound to an 'Error_Code' starting with 'Emr'. 
@@ -26,18 +28,16 @@ The error category of 'Inter-model' collects all kinds of formatting errors that
 |Error_Code|Error_Tag|Note|
 |:------|:------|:-----|
 |Emr0001|Duplicate transcript found|Done|
-|Emr0002|wrongly merged gene parent?|**_TBA_**|
-|Emr0003|wrongly split gene parent?|**_TBA_**|
-|Emr0004|models with distant isoforms|**_TBA_**|
-|Emr0005|Duplicate ID|Done|
+|Emr0002|Incorrectly split gene parent?|**_TBA_**|
+|Emr0003|Duplicate ID|Done|
 
 ### Single feature (Esf)
 The error category of 'Single Feature' collects all kinds of formatting errors that could be found by searching the gff file line by line. An error belongs to this category would be bound to an 'Error_Code' starting with 'Esf'. 
 
 |Error_Code|Error_Tag|Note|
 |:------|:------|:-----|
-|Esf0001|pseudogene or not?|Done|
-|Esf0002|Negative/Zero start/end coordinate|Done|
+|Esf0001|Feature type may need to be changed to pseudogene|Done|
+|Esf0002|Start/Stop is not a valid 1-based integer coordinate|Done|
 |Esf0003|strand information missing|**_TBA_**|
 |Esf0004|Seqid not found in any ##sequence-region|Done|
 |Esf0005|Start is less than the ##sequence-region start|Done|
