@@ -9,6 +9,9 @@ Currently, ~50 types of formatting errors can be detected. Errors are detected b
 
 Please view the wiki page of [QC phase](https://github.com/NAL-i5K/I5KNAL_OGS/wiki/QC-phase) for the full list of  detected error types.
 
+## Q: Why is gff-QC.py taking so long to run? (Detection of GFF3 format errors: gff-QC.py)
+gff-QC.py can take a while if your gff3 file is large - please be patient!
+
 ## Q: Why does the sorted gff3 file have a different number of lines than the input file? (Sort a GFF3 file: gff3-sort.py)
 The program gff3-sort.py automatically ignores the hash tag lines other than ##gff-version 3 and ###. Therefore, the total lines of the output file might be different from the input. To check the consistency of the lines, please use the following command,
 
@@ -21,6 +24,5 @@ In addition, if your input gff file contains a feature that has two or more pare
 ## Q: Which codons are considered for translation? (Generate biological sequences from a GFF3 file: gff3_to_fasta.py)
 Translation from 64 combinations of [standard codons](https://www-bimas.cit.nih.gov/molbio/translate/codes.html) (Only standard codons and universal stop codons are considered.)
 
-## Q: Why is gff-QC.py taking so long to run? (Detection of GFF3 format errors: gff-QC.py)
-gff-QC.py can take a while if your gff3 file is large - please be patient!
-
+## Q: Why does gff3-merge.py sometimes reject auto-assigned replace tags when the reference model has multiple isoforms? (Merge 2 GFF3 files: gff3-merge.py)
+It is possible for a modified model to have multiple isoforms that do not share CDS with each other - for example with partial models due to a poor genome assembly. In this case, the auto-assignment program will assign different replace tags to each isoform, but will then reject these auto-assigned replace tags because it expects isoforms of a gene model to have the same replace tags (see section "Some notes on multi-isoform models", above). You'll need to add the replace tags manually - all isoforms should carry the replace tags of all models to be replaced by the whole gene model.
