@@ -10,7 +10,7 @@ Currently, ~50 types of formatting errors can be detected. Errors are detected b
 * Inter-model errors (Emr) – multiple features across models
 * Single feature errors (Esf) – each single feature.
 
-Please view the wiki page of [gff-QC.py](https://github.com/mpoelchau/GFF3toolkit/wiki/Detection-of-GFF3-format-errors) for the full list of  detected error types.
+Please view the wiki page of [gff-QC.py](https://github.com/NAL-i5K/GFF3toolkit/wiki/Detection-of-GFF3-format-errors) for the full list of  detected error types.
 
 ## Q: Why is gff-QC.py taking so long to run? (Detection of GFF3 format errors: gff-QC.py)
 gff-QC.py can take a while if your gff3 file is large - please be patient!
