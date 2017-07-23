@@ -16,7 +16,7 @@ Please view the wiki page of [gff-QC.py](https://github.com/NAL-i5K/GFF3toolkit/
 gff-QC.py can take a while if your gff3 file is large - please be patient!
 
 ## Q: Why does the sorted gff3 file have a different number of lines than the input file? (Sort a GFF3 file: gff3_sort.py)
-The program gff3_sort.py automatically ignores the hash tag lines other than ##gff-version 3 and ###. Therefore, the total lines of the output file might be different from the input. To check the consistency of the lines, please use the following command,
+3.	The program gff3_sort.py automatically ignores the hash tag lines other than ##gff-version 3 and ### during processing a GFF3 file. After sorting, the program puts one line of ### between every gene model in the output GFF3. Therefore, the total lines of the output file might be different from the input. To check the consistency of the lines, please use the following command,
 
 >  grep -v "#" input.gff |wc -l
 
