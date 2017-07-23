@@ -15,8 +15,8 @@ Please view the wiki page of [gff-QC.py](https://github.com/NAL-i5K/GFF3toolkit/
 ## Q: Why is gff-QC.py taking so long to run? (Detection of GFF3 format errors: gff-QC.py)
 gff-QC.py can take a while if your gff3 file is large - please be patient!
 
-## Q: Why does the sorted gff3 file have a different number of lines than the input file? (Sort a GFF3 file: gff3-sort.py)
-The program gff3-sort.py automatically ignores the hash tag lines other than ##gff-version 3 and ###. Therefore, the total lines of the output file might be different from the input. To check the consistency of the lines, please use the following command,
+## Q: Why does the sorted gff3 file have a different number of lines than the input file? (Sort a GFF3 file: gff3_sort.py)
+The program gff3_sort.py automatically ignores the hash tag lines other than ##gff-version 3 and ###. Therefore, the total lines of the output file might be different from the input. To check the consistency of the lines, please use the following command,
 
 >  grep -v "#" input.gff |wc -l
 
