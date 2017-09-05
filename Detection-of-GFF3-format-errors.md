@@ -9,7 +9,7 @@ Errors are detected by reviewing three types of feature sets in a GFF3 file, and
 
 Below we list all errors currently considered by gff3-QC.py, including the error code, the error tag (a brief explanation of the error), and a note whether the error is fully implemented in gff3-QC.py.
 
-View the [gff3-QC.py readme](https://github.com/NAL-i5K/GFF3toolkit/blob/master/gff-QC.md) for instructions on how to run the program.
+View the [gff3-QC.py readme](https://github.com/NAL-i5K/GFF3toolkit/blob/master/gff3-QC.md) for instructions on how to run the program.
 
 ### Intra-model: Multiple features within a model (Ema)
 The error category 'Intra-model' collects formatting errors that can be found by jointly considering multiple features within a gene model, such as gene, mRNA, exon, and CDS features. Errors in this category are given an 'Error_Code' starting with 'Ema'.
