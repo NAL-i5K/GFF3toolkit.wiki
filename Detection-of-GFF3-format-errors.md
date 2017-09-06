@@ -7,7 +7,7 @@ Errors are detected by reviewing three types of feature sets in a GFF3 file, and
 * Inter-model errors (Emr) – multiple features across models
 * Single feature errors (Esf) – each single feature.
 
-Below we list all errors currently considered by gff3-QC.py, including the error code, the error tag (a brief explanation of the error), and a note whether the error is fully implemented in gff3_QC.py.
+Below we list all errors currently considered by gff3_QC.py, including the error code, the error tag (a brief explanation of the error), and a note whether the error is fully implemented in gff3_QC.py.
 
 View the [gff3_QC.py readme](https://github.com/NAL-i5K/GFF3toolkit/blob/master/gff3_QC.md) for instructions on how to run the program.
 
