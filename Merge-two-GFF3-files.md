@@ -16,11 +16,11 @@
 
 ## Background
 
-The program gff3-merge.py was developed to merge output from the manual annotation program Apollo (http://genomearchitect.github.io/) with a single reference GFF3 file as part of the i5k pilot project. The idea is to have a program that will take manual annotations from Apollo, and fold these into a single reference gene set, where manual annotations replace overlapping models in the reference gene set.
+The program gff3_merge.py was developed to merge output from the manual annotation program Apollo (http://genomearchitect.github.io/) with a single reference GFF3 file as part of the i5k pilot project. The idea is to have a program that will take manual annotations from Apollo, and fold these into a single reference gene set, where manual annotations replace overlapping models in the reference gene set.
 
-At a minimum, we recommend running the program gff3-QC.py on the manual annotation GFF3 prior to running gff3-merge.py, if not also the reference GFF3 file. Otherwise, you may incorporate errors into the merged GFF3 file, or the merge program may not work to begin with.
+At a minimum, we recommend running the program gff3_QC.py on the manual annotation GFF3 prior to running gff3_merge.py, if not also the reference GFF3 file. Otherwise, you may incorporate errors into the merged GFF3 file, or the merge program may not work to begin with.
 
-The program gff3-merge.py can be conceptually separated into 3 steps:
+The program gff3_merge.py can be conceptually separated into 3 steps:
 
 1. Recognize or auto-assign [Replace Tags](#replace-tags) to transcripts or mRNAs in the modified GFF3 file
 2. Determine merge actions based on the Replace Tags:
@@ -34,7 +34,7 @@ The program gff3-merge.py can be conceptually separated into 3 steps:
 
 Note that all information, including functional information (e.g. Name, Dbxrefs, etc.), from the modified GFF3 file replaces the corresponding reference information in the merged GFF3 file, meaning that any functional information in models slated to be replaced in the reference GFF3 file will NOT be carried over into the merged GFF3 file.
 
-View the [gff3-merge.py readme](https://github.com/NAL-i5K/GFF3toolkit/blob/master/gff3-merge.md) for instructions on how to run the program.
+View the [gff3_merge.py readme](https://github.com/NAL-i5K/GFF3toolkit/blob/master/gff3_merge.md) for instructions on how to run the program.
 
 ## Replace Tags 
 ([back](#table-of-contents))
