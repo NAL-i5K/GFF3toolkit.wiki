@@ -69,3 +69,15 @@ Esf0039	|Strand value of Target attribute has illegal characters|
 Esf0040	|Value of Is_circular attribute is not "true"|
 
 ## Fix function
+|fix function|method|
+|---|---|
+|delete_model|remove the whole model from the original gff3 file|
+|remove_duplicate_trans|remove the duplicate transcripts|
+|remove_directive|remove the directive|
+|pseudogene|remove CDS feature and change the feature type of the other feature: first-level → pseudogene; second-level → pseudogenic_transcript; third-level(exon) → pseudogenic_exon|
+|fix_boundary|update the coordinate of the parent by using the minimum and the maximum coordinate of the child feature|
+|fix_phase|correct phase by the function `next_phase = (3 - ((CDS['end'] - CDS['start'] + 1 - phase) % 3)) % 3`|
+|fix_attributes|remove empty attribute tag/value; remove the redundant equal sign(=); remove dupliacte attribute; make the first character of the unknown reserved attribute lower case; merge multiple attribute tag and remove the duplicate attribute value; replace `,` with `%2C`| 
+|split|split the incorrectly merged transcript from a gene model and generate a new gene model|
+|merge|merge the incorrectly split gene model|
+|add_gff3_version|Add `##gff-version 3` to the first line of gff3 file|
