@@ -49,6 +49,7 @@ Esf0041|Unknown reserved (uppercase) attribute|fix_attributes
 |split|split the incorrectly merged transcript from a gene model and generate a new gene model|
 |merge|merge the incorrectly split gene model|
 |add_gff3_version|Add `##gff-version 3` to the first line of gff3 file|
+|gff3 parse|parse the gff3 file; ignore blank line in gff3; remove the white chars at the start of a line|
 
 ## Currently no automatic fix available 
 |Error code|Error tag|
