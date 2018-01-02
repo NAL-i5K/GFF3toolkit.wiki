@@ -4,7 +4,6 @@ The gff3_fix program fixes 30 error types detected by the program [gff3_QC.py](h
 ## gff3_fix
 |Error code|Error tag|Fix function|
 |---|---|---|
-Error code|Error tag|Fix function
 Ema0001|Parent feature start and end coordinates exceed those of child features|fix_boundary
 Ema0003|This feature is not contained within the parent feature coordinates|fix_boundary
 Ema0005|Pseudogene has invalid child feature type|pseudogene
@@ -30,6 +29,7 @@ Esf0027|Phase is required for all CDS features|fix_phase
 Esf0029|Attributes must contain one and only one equal (=) sign|fix_attributes
 Esf0030|Empty attribute tag|fix_attributes
 Esf0031|Empty attribute value|fix_attributes
+Esf0032|Found multiple attribute tags|fix_attributes
 Esf0033|Found ", " in a attribute, possible unescaped|fix_attributes
 Esf0034|attribute has identical values (count, value)|fix_attributes
 Esf0036|Value of a attribute contains unescaped ","|fix_attributes
