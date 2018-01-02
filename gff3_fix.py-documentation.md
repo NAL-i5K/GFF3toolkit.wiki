@@ -68,3 +68,4 @@ Esf0038	|Start/End value of Target attribute is not a valid integer coordinate|
 Esf0039	|Strand value of Target attribute has illegal characters|
 Esf0040	|Value of Is_circular attribute is not "true"|
 
+## Fix function
