@@ -7,7 +7,7 @@ Errors were divided into three types, based on how they could be corrected:
 * manual – needs to be fixed manually
 
 ## Automatic
-|Error code|Error tag|Priority|Fix function|
+|Error code|Error tag|prority|fix function|
 |---|---|---|---|
 |Emr0001|Duplicate transcript found|high|remove_duplicate_trans|
 |Esf0003|strand information missing|high|delet_model|
@@ -43,5 +43,28 @@ Errors were divided into three types, based on how they could be corrected:
 ## Semi-automatic
 None
 ## manual
-|Error code|Error tag|Priority|Fix function|
-|---|---|---|---|
+|Error code|Error tag|
+|---|---|
+Ema0002	|Protein sequence contains internal stop codons|
+Ema0004	|Incomplete gene feature that should contain at least one mRNA, exon, and CDS|
+Ema0008	|Warning for distinct isoforms that do not share any regions|
+Emr0003	|Duplicate ID|
+Esf0004	|Seqid not found in any ##sequence-region|
+Esf0005	|Start is less than the ##sequence-region start|
+Esf0006	|End is greater than the ##sequence-region end|
+Esf0007	|Seqid not found in the embedded ##FASTA|
+Esf0008	|End is greater than the embedded ##FASTA sequence length|
+Esf0009	|Found Ns in a feature using the embedded ##FASTA|
+Esf0010	|Seqid not found in the external FASTA file|
+Esf0011	|End is greater than the external FASTA sequence length|
+Esf0012	|Found Ns in a feature using the external FASTA|
+Esf0015	|Expecting certain fields in the feature|
+Esf0019	|Version is not "3"|
+Esf0023	|escape certain characters|
+Esf0024	|Score is not a valid floating point number|
+Esf0035	|attribute has unresolved forward reference|
+Esf0037	|Target attribute should have 3 or 4 values|
+Esf0038	|Start/End value of Target attribute is not a valid integer coordinate|
+Esf0039	|Strand value of Target attribute has illegal characters|
+Esf0040	|Value of Is_circular attribute is not "true"|
+
