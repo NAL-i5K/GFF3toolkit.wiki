@@ -4,4 +4,6 @@
 
 [gff3_merge.py documentation](https://github.com/NAL-i5K/GFF3toolkit/wiki/merge-two-gff3-files)
 
+[gff3_fix.py documentation](https://github.com/NAL-i5K/GFF3toolkit/wiki/gff3_fix.py-documentation)
+
 [FAQ](https://github.com/NAL-i5K/GFF3toolkit/wiki/FAQ)
