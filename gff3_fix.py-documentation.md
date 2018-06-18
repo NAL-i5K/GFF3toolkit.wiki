@@ -44,7 +44,7 @@ Esf0041|Unknown reserved (uppercase) attribute|fix_attributes
 |remove_directive|remove the directive|
 |pseudogene|remove CDS feature and change the feature type of the other feature: first-level → pseudogene; second-level → pseudogenic_transcript; third-level(exon) → pseudogenic_exon|
 |fix_boundary|update the coordinate of the parent by using the minimum and the maximum coordinate of the child feature|
-|fix_phase|correct phase by the function `next_phase = (3 - ((CDS['end'] - CDS['start'] + 1 - phase) % 3)) % 3`|
+|fix_phase|correct phase by the function `next_phase = (3 - ((CDS['end'] - CDS['start'] + 1 - phase) % 3)) % 3`. Note: If the first CDS segment doesn't have a phase, the initial phase will be 0.|
 |fix_attributes|remove empty attribute tag/value; remove the redundant equal sign(=); remove dupliacte attribute; make the first character of the unknown reserved attribute lower case; merge multiple attribute tag and remove the duplicate attribute value; replace `,` with `%2C`| 
 |split|split the incorrectly merged transcript from a gene model and generate a new gene model|
 |merge|merge the incorrectly split gene model|
