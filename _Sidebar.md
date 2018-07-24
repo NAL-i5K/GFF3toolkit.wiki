@@ -1,4 +1,3 @@
-## Start from 1.3.0, please use our [readthedocs site](https://gff3toolkit.readthedocs.io/en/latest/) for documentation.
 
 [Home](https://github.com/NAL-i5K/GFF3toolkit/wiki)
 
