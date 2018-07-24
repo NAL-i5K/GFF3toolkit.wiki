@@ -1,3 +1,5 @@
+## Start from 1.3.0, please use our [readthedocs site](https://gff3toolkit.readthedocs.io/en/latest/) for documentation.
+
 ## Table of Contents  
 
 [Background](#background)
